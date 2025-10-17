@@ -30,12 +30,26 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+Definition:
+A function is “a reusable block of code designed to perform a specific task.” It helps you avoid repeating the same code.
 
-Check out this example:
+Analogy:
+A function is like a vending machine you give it something (input), it does its job, and gives something back (output). You can use it anytime without rebuilding it.
 
-```js
-// Add your example here
-```
+Example:
 
-[Replace with your explanation of the example and explanation of the syntax]
+    const addNumbers = (a, b) => {
+    return a + b
+    };
+    addNumbers(3, 5); // Function call
+
+    => makes it an arrow function.
+
+Explantion:
+     (a, b) are parameters — the inputs.
+
+{ } is the code block — what the function does.
+
+return gives back a result.
+
+addNumbers(3, 5) calls the function — it runs and returns 8.
